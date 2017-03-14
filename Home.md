@@ -4,29 +4,31 @@ Welcome to the NettyGameServer wiki!
 
 > 使用netty4.X实现的手机游戏服务器，支持tcp，udp链接，采用protobuf自定义协议栈进行网络通信,支持rpc远程调用,使用protostuff进行rpc协议序列化
 
-- [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+## 1. [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
 
-### 测试用例调试
+## 2. 测试用例调试
 
-1. 启动服务器
+2.1. 启动服务器
     - 运行com.wolf.shoot.server.GameServer 类
 
-2. 测试用例
+2.2. 测试用例
     - test/game包
     - test/rpc包
  
  
 
 
-## 打包&部署&启动
+## 3. 打包&部署&启动
 - path:bin/
+
 ```
 .
 ├── build.sh  // 打包脚本
 ├── config
 │   └── launch.sh // 启动备份脚本
 └── dist.sh //解压build.sh 包并调用启动脚本
+```
 
-
+## 贡献源码交流
 - 作者qq 330258845
 - QQ群310158485
