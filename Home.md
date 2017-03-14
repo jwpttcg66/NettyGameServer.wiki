@@ -4,6 +4,8 @@ Welcome to the NettyGameServer wiki!
 
 > 使用netty4.X实现的手机游戏服务器，支持tcp，udp链接，采用protobuf自定义协议栈进行网络通信,支持rpc远程调用,使用protostuff进行rpc协议序列化
 
+- [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+
 ### tcp自定义协议栈
 - 消息结构为NetMessageHead,NetProtoBufMessageBody
 - 消息头NetMessageHead结构为
@@ -19,7 +21,7 @@ Welcome to the NettyGameServer wiki!
 内容 bytes body;
 ```
 
-### udp自定义协议栈为
+### udp自定义协议栈
 - 消息结构为NetUdpMessageHead,NetProtoBufMessageBody
 - 消息头NetUdpMessageHead结构为
 ```
