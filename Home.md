@@ -6,27 +6,26 @@ Welcome to the NettyGameServer wiki!
 
 - [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
 
-### 测试用例
-启动gameserver类，启动服务器
-test下game包，rpc包 启动对应客户端
-代码最后通过maven部署
+### 测试用例调试
+
+1. 启动服务器
+    - 运行com.wolf.shoot.server.GameServer 类
+
+2. 测试用例
+    - test/game包
+    - test/rpc包
+ 
+ 
 
 
-## maven - 打包
-- script_path:bin/build.sh
+## 打包&部署&启动
+- path:bin/
 ```
-cd bin
-./build.sh
-```
-
-## 部署&启动
-- script_path:bin/dist.sh
-```
-mkdir dist
-tar -zxvf netty_game_server_v1.0_20170313_1210.tar.gz -C dist
-cd dist
-sh launch.sh  start
-```
+.
+├── build.sh  // 打包脚本
+├── config
+│   └── launch.sh // 启动备份脚本
+└── dist.sh //解压build.sh 包并调用启动脚本
 
 
 - 作者qq 330258845
