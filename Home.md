@@ -29,6 +29,6 @@ Welcome to the NettyGameServer wiki!
 └── dist.sh //解压build.sh 包并调用启动脚本
 ```
 
-## 贡献源码交流
+## 4.贡献源码&合作&交流
 - 作者qq 330258845
 - QQ群310158485
