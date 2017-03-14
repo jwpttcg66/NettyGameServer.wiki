@@ -4,7 +4,10 @@ Welcome to the NettyGameServer wiki!
 
 > 使用netty4.X实现的手机游戏服务器，支持tcp，udp链接，采用protobuf自定义协议栈进行网络通信,支持rpc远程调用,使用protostuff进行rpc协议序列化
 
-## 1. [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+## 1. 代码学习研读
+
+- [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+- [各模块核心代码整理 by zhujin](code-design-learn)
 
 ## 2. 测试用例调试
 
