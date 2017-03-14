@@ -7,7 +7,7 @@ Welcome to the NettyGameServer wiki!
 ## 1. 代码学习研读
 
 - [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
-- [各模块核心代码整理 by zhujin](code-design-learn)
+- [各模块核心代码学习 by zhujin](code-design-learn)
 
 ## 2. 测试用例调试
 
