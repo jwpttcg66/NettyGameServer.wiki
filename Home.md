@@ -11,14 +11,11 @@ Welcome to the NettyGameServer wiki!
 
 ## 2. 测试用例调试
 
-2.1. 启动服务器
+1. 启动服务器
     - 运行com.wolf.shoot.bootstrap.GameServer 类
 
-2.2. 测试用例
-    - test/game包
-    - test/rpc包
- 
- 
+2. 测试用例
+    - test/net/client包
 
 
 ## 3. 打包&部署&启动
