@@ -15,7 +15,7 @@ Welcome to the NettyGameServer wiki!
     - 运行com.wolf.shoot.bootstrap.GameServer 类
 
 2. 测试用例
-    - test/net/client包
+    - test下面net.client包
 
 
 ## 3. 打包&部署&启动
