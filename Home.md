@@ -11,7 +11,7 @@ Welcome to the NettyGameServer wiki!
 
 ## 2. 使用手册
 
-- [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+- [拓展使用](use)
 
 ## 3. 测试用例调试
 
