@@ -11,7 +11,7 @@ Welcome to the NettyGameServer wiki!
 
 ## 2. 使用手册
 
-- [服务器启动](use)
+- [服务器启动](use start)
 
 ## 3. 测试用例调试
 
