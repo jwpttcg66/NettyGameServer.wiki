@@ -1,9 +1,12 @@
-# gameserver拓展使用
+# 启动拓展
 
- public class GameServerEx extends GameServer{
+```
+public class GameServerEx extends GameServer{
 
-     public static void main(String[] args) {
-         new GameServer().main(args);
-     }
- }
+    public static void main(String[] args) {
+        new GameServer().main(args);
+    }
+}
+
+```
 
