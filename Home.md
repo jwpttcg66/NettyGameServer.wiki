@@ -9,7 +9,11 @@ Welcome to the NettyGameServer wiki!
 - [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
 - [各模块核心代码学习 by zhujin](code-design-learn)
 
-## 2. 测试用例调试
+## 2. 使用手册
+
+- [TCP/UDP-协议栈-格式详解](tcp-udp-bytes-protol)
+
+## 3. 测试用例调试
 
 1. 启动服务器
     - 运行com.wolf.shoot.bootstrap.GameServer 类
