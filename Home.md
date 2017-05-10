@@ -12,7 +12,7 @@ Welcome to the NettyGameServer wiki!
 ## 2. 使用手册
 
 - [服务器启动](use-start)
-- [db使用手册](tcp-udp-bytes-protol)
+- [db使用手册](https://github.com/jwpttcg66/GameShardingDb/wiki)
 ## 3. 测试用例调试
 
 1. 启动服务器
