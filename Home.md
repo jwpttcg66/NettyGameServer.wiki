@@ -13,7 +13,7 @@ Welcome to the NettyGameServer wiki!
 
 - [服务器启动](use-start)
 - [db使用手册](https://github.com/jwpttcg66/GameShardingDb/wiki)
-## 3. 参考工程
+## 3. 实例工程
 - [netty-game-server-start](https://github.com/jwpttcg66/netty-game-server-start)
 
 ## 4. 测试用例调试
