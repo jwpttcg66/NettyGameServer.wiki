@@ -13,7 +13,10 @@ Welcome to the NettyGameServer wiki!
 
 - [服务器启动](use-start)
 - [db使用手册](https://github.com/jwpttcg66/GameShardingDb/wiki)
-## 3. 测试用例调试
+## 3. 参考工程
+- [netty-game-server-start](https://github.com/jwpttcg66/netty-game-server-start)
+
+## 4. 测试用例调试
 
 1. 启动服务器
     - 运行com.wolf.shoot.bootstrap.GameServer 类
@@ -22,7 +25,7 @@ Welcome to the NettyGameServer wiki!
     - test下面net.client包
 
 
-## 3. 打包&部署&启动
+## 5 打包&部署&启动
 - path:bin/
 
 ```
@@ -33,6 +36,6 @@ Welcome to the NettyGameServer wiki!
 └── dist.sh //解压build.sh 包并调用启动脚本
 ```
 
-## 4.贡献源码&合作&交流
+## 6.贡献源码&合作&交流
 - 作者qq 330258845
 - QQ群310158485
