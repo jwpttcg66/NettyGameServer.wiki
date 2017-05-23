@@ -38,10 +38,10 @@ Welcome to the NettyGameServer wiki!
 ```
 
 ## 6.源码友情链接
-- [ExcelToCode](https://github.com/youlanhai/ExcelToCode)
-- [GameShardingDb](https://github.com/jwpttcg66/GameShardingDb)
-- [GameThreadPool](https://github.com/jwpttcg66/GameThreadPool)
-- [game-executor](https://github.com/jwpttcg66/game-executor)
+- [ExcelToCode 数据字典生成](https://github.com/youlanhai/ExcelToCode)
+- [GameShardingDb 游戏数据库](https://github.com/jwpttcg66/GameShardingDb)
+- [GameThreadPool 游戏常用线程池](https://github.com/jwpttcg66/GameThreadPool)
+- [game-executor 游戏常用循环调度执行器](https://github.com/jwpttcg66/game-executor)
 
 ## 7.贡献源码&合作&交流
 - 作者qq 330258845
