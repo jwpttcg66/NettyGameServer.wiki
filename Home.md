@@ -40,6 +40,7 @@ Welcome to the NettyGameServer wiki!
 ## 6.源码友情链接
 - [ExcelToCode](https://github.com/youlanhai/ExcelToCode)
 - [GameShardingDb](https://github.com/jwpttcg66/GameShardingDb)
+- [GameThreadPool](https://github.com/jwpttcg66/GameThreadPool)
 ## 7.贡献源码&合作&交流
 - 作者qq 330258845
 - QQ群310158485
