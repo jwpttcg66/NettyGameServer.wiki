@@ -41,6 +41,8 @@ Welcome to the NettyGameServer wiki!
 - [ExcelToCode](https://github.com/youlanhai/ExcelToCode)
 - [GameShardingDb](https://github.com/jwpttcg66/GameShardingDb)
 - [GameThreadPool](https://github.com/jwpttcg66/GameThreadPool)
+- [game-executor](https://github.com/jwpttcg66/game-executor)
+
 ## 7.贡献源码&合作&交流
 - 作者qq 330258845
 - QQ群310158485
