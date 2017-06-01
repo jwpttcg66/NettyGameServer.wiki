@@ -20,14 +20,14 @@ Welcome to the NettyGameServer wiki!
 ## 4. 测试用例调试
 
 1. 启动服务器
-    - 运行com.wolf.shoot.bootstrap.GameServer 类
+    - 运行game-core模块下com.snowcattle.game.bootstrap 类
 
 2. 测试用例
-    - test下面net.client包
+    - 运行game-core模块下test下面net.client包
 
 
 ## 5 打包&部署&启动
-- path:bin/
+- path:game-core模块deploy
 
 ```
 .
