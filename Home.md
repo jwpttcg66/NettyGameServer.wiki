@@ -45,4 +45,4 @@ Welcome to the NettyGameServer wiki!
 
 ## 7.贡献源码&合作&交流
 - 作者qq 330258845
-- QQ群310158485
+- QQ群 310158485
