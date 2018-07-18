@@ -16,7 +16,7 @@ Welcome to the NettyGameServer wiki!
 - [数据字典](dict)
 ## 3. 实例工程
 - [netty-game-server-start](https://github.com/jwpttcg66/netty-game-server-start)
-- 这个工程是个早期版本实例。最新版本还没有兼容。
+> 这个工程是个早期版本实例。最新版本还没有兼容。
 
 ## 4. 测试用例调试
 
