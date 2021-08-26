@@ -14,6 +14,7 @@ Welcome to the NettyGameServer wiki!
 - [服务器启动](use-start)
 - [db使用手册](https://github.com/jwpttcg66/GameShardingDb/wiki)
 - [数据字典](dict)
+- [工具GameCodeGenerate](地址https://github.com/jwpttcg66/GameCodeGenerate)
 ## 3. 实例工程
 - [netty-game-server-start](https://github.com/jwpttcg66/netty-game-server-start)
 > 这个工程是个早期版本实例。最新版本还没有兼容。
