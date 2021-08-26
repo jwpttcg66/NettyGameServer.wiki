@@ -44,7 +44,7 @@ Welcome to the NettyGameServer wiki!
 - [GameShardingDb 游戏数据库](https://github.com/jwpttcg66/GameShardingDb)
 - [GameThreadPool 游戏常用线程池](https://github.com/jwpttcg66/GameThreadPool)
 - [game-executor 游戏常用循环调度执行器](https://github.com/jwpttcg66/game-executor)
-- [工具GameCodeGenerate](地址https://github.com/jwpttcg66/GameCodeGenerate)
+- [工具GameCodeGenerate](https://github.com/jwpttcg66/GameCodeGenerate)
 
 ## 7.贡献源码&合作&交流
 - 作者qq 330258845
